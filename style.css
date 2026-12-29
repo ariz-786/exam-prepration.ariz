@@ -1,0 +1,459 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7f9fc;
+    color: #17233d;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    min-height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 15px rgba(0,0,0,.05);
+    gap: 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #3569df;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #526078;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #3569df;
+}
+
+.hero {
+    min-height: 520px;
+    padding: 75px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(120deg, #eaf1ff, #f8fbff);
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.tag,
+.section-heading span,
+.about-section > span {
+    color: #3569df;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #3569df;
+}
+
+.hero-content p {
+    color: #64718a;
+    max-width: 480px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.btn {
+    background: #3569df;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #214eb5;
+    transform: translateY(-3px);
+}
+
+.btn.outline {
+    background: white;
+    color: #3569df;
+    border: 1px solid #3569df;
+}
+
+.hero-card {
+    background: white;
+    padding: 38px 30px;
+    width: 290px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(53,105,223,.12);
+}
+
+.book-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.hero-card h2 {
+    font-size: 21px;
+}
+
+.hero-card p {
+    font-size: 12px;
+    color: #748096;
+    margin-top: 12px;
+}
+
+.hero-line {
+    height: 4px;
+    background: #3569df;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: clamp(25px, 4vw, 34px);
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: #748096;
+    font-size: 13px;
+}
+
+.semester-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.subject-card {
+    background: white;
+    border: 1px solid #e8edf5;
+    padding: 25px;
+    border-radius: 13px;
+    transition: .3s;
+}
+
+.subject-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(30,60,120,.09);
+    border-color: #b8caff;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.subject-card > span {
+    color: #3569df;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.subject-card h3 {
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.subject-card p {
+    color: #748096;
+    font-size: 12px;
+    min-height: 55px;
+}
+
+.subject-card a {
+    display: inline-block;
+    color: #3569df;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.notes-section {
+    background: #edf3ff;
+}
+
+.notes-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.note-box {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e6ebf5;
+}
+
+.note-label {
+    color: #3569df;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.note-box h3 {
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.note-box h4 {
+    margin: 20px 0 8px;
+    font-size: 14px;
+}
+
+.note-box p,
+.note-box li {
+    color: #66738a;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.note-box ul {
+    padding-left: 20px;
+}
+
+.note-box pre {
+    padding: 16px;
+    background: #17233d;
+    color: #c4e4ff;
+    overflow-x: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.question-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.question-list details {
+    background: white;
+    border: 1px solid #e6ebf5;
+    border-radius: 9px;
+    margin-bottom: 12px;
+    padding: 18px 20px;
+}
+
+.question-list summary {
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    color: #263c64;
+}
+
+.question-list details p {
+    font-size: 12px;
+    color: #718098;
+    padding-top: 15px;
+}
+
+.question-list details[open] {
+    border-color: #9cb8ff;
+}
+
+.about-section {
+    text-align: center;
+    padding: 65px 10%;
+    background: #eaf1ff;
+}
+
+.about-section h2 {
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.about-section p {
+    color: #64718a;
+    font-size: 13px;
+    max-width: 650px;
+    margin: auto;
+}
+
+footer {
+    background: #17233d;
+    color: white;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+footer p,
+footer > a:last-child {
+    font-size: 11px;
+    color: #c1cce0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .semester-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 4%;
+    }
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .hero-content p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+    .semester-grid,
+    .notes-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-card p {
+        min-height: auto;
+    }
+
+    .about-section {
+        padding: 50px 6%;
+    }
+
+    .about-section h2 {
+        font-size: 24px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 360px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .btn {
+        padding: 11px 15px;
+    }
+}
